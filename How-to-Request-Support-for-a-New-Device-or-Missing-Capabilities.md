@@ -1,5 +1,3 @@
-# How to Request Support for a New Device or Missing Capabilities
-
 If you have added your device to Homey but some capabilities available in the official Ledvance mobile app are missing, you can help me and yourself to extend the app’s functionality by following the steps below:
 
 1. Choose the closest matching device type during the Homey pairing process.  
