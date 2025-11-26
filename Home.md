@@ -1,1 +1,1 @@
-Welcome to the com.heszi.ledvance-wifi wiki!
+[How to request support for a new device or missing capabilities](https://github.com/heszegi/com.heszi.ledvance-wifi/wiki/How-to-Request-Support-for-a-New-Device-or-Missing-Capabilities)
