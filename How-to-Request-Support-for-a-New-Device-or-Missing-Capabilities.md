@@ -7,7 +7,7 @@ If you have added your device to Homey but some capabilities available in the of
 5. Save the Advanced Flow.  
 6. In the official Ledvance app, change the capabilities that are missing in Homey a few times.  
 7. Open the Homey notification to view the raw key/value data sent by the device.  
-8. Collect the missing capability data (Key, Min value, Max value, Description).  
+8. Collect the missing capability data (Key, Min value, Max value).  
 9. Create a GitHub issue with the collected data and the required details.
 
 **Example:**
