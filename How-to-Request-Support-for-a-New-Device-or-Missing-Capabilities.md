@@ -1,5 +1,6 @@
 If you have added your device to Homey but some capabilities available in the official Ledvance mobile app are missing, you can help me and yourself to extend the app’s functionality by following the steps below:
 
+0. Install the latest test version of the app: https://homey.app/en-hu/app/com.heszi.ledvance-wifi/Ledvance-Smart+-Wifi/test/
 1. Choose the closest matching device type during the Homey pairing process.  
 2. Install the device manually by entering the required information.  
 3. Create an Advanced Flow using the trigger card: **Device dp refresh**.  
